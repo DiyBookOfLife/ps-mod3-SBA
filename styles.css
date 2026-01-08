@@ -1,0 +1,88 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;600&display=swap');
+
+/* CSS Variables (Style Guide) */
+:root {
+  --green: hsl(171, 66%, 44%);
+  --blue: hsl(233, 100%, 69%);
+  --gray-dark: hsl(210, 10%, 33%);
+  --gray-light: hsl(201, 11%, 66%);
+}
+
+/* Base Styles */
+header {
+  background-image: url('../clipboard-landing-page-master/images/bg-header-mobile.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: top center;
+}
+
+body {
+  font-family: 'Bai Jamjuree', sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--gray-light);
+  background-color: #ffffff;
+}
+
+/* Typography */
+h1,
+h2,
+h3 {
+  color: var(--gray-dark);
+  font-weight: 600;
+}
+
+p {
+  max-width: 650px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Buttons (Bootstrap Overrides) */
+.btn-primary {
+  background-color: var(--green);
+  border-color: var(--green);
+}
+
+.btn-primary:hover {
+  background-color: hsl(171, 66%, 38%);
+  border-color: hsl(171, 66%, 38%);
+}
+
+.btn-secondary {
+  background-color: var(--blue);
+  border-color: var(--blue);
+}
+
+.btn-secondary:hover {
+  background-color: hsl(233, 100%, 64%);
+  border-color: hsl(233, 100%, 64%);
+}
+
+/* Footer */
+footer {
+  background-color: #f5f6f8;
+}
+
+footer a {
+  color: var(--gray-dark);
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: var(--green);
+}
+
+/* Attribution */
+.attribution {
+  font-size: 0.875rem;
+  color: var(--gray-light);
+}
+
+/* Responsive Design */
+@media (min-width: 768px) {
+  header {
+    background-image: url('../clipboard-landing-page-master/images/bg-header-desktop.png');
+  }
+}
