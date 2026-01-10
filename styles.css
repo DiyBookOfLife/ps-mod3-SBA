@@ -1,5 +1,5 @@
 /* Google Font */
-@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;600&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;600&display=swap");
 
 /* CSS Variables (Style Guide) */
 :root {
@@ -11,14 +11,14 @@
 
 /* Base Styles */
 header {
-  background-image: url('../clipboard-landing-page-master/images/bg-header-mobile.png');
+  background-image: url("../clipboard-landing-page-master/images/bg-header-mobile.png");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: top center;
 }
 
 body {
-  font-family: 'Bai Jamjuree', sans-serif;
+  font-family: "Bai Jamjuree", sans-serif;
   font-size: 18px;
   line-height: 1.6;
   color: var(--gray-light);
@@ -43,6 +43,7 @@ p {
 .btn-primary {
   background-color: var(--green);
   border-color: var(--green);
+  border-radius: 20px;
 }
 
 .btn-primary:hover {
@@ -53,6 +54,7 @@ p {
 .btn-secondary {
   background-color: var(--blue);
   border-color: var(--blue);
+  border-radius: 20px;
 }
 
 .btn-secondary:hover {
@@ -83,6 +85,6 @@ footer a:hover {
 /* Responsive Design */
 @media (min-width: 768px) {
   header {
-    background-image: url('../clipboard-landing-page-master/images/bg-header-desktop.png');
+    background-image: url("../clipboard-landing-page-master/images/bg-header-desktop.png");
   }
 }
